@@ -63,8 +63,6 @@ ResLNet-Low-Light-Enhancement/
 │   └── inference.py    # Inference script
 ├── weights/
 │   └── model_best.pth  # Trained model weights (< 1 MB)
-├── docs/
-│   └── architecture.png
 ├── requirements.txt
 └── README.md
 ```
